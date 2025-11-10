@@ -1,0 +1,299 @@
+<main>
+
+    <section class="latest-posts">
+        <div class="container">
+
+            <h2>Latest Posts</h2>
+            <ul class="posts-list">
+                <% latestPosts.forEach(post=> {%>
+                    <li>
+                        <a href="/news/<%=post._id%>">
+                            <span>
+                                <%=post.title %>
+                            </span>
+
+                            <%post.body %>
+                        </a>
+                    </li>
+                    <% }); %>
+            </ul>
+        </div>
+
+    </section>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12 hero-content">
+                    <div class="text-center">
+                        <h1 class="hero-title">Welcome to Mekong Tech Center</h1>
+                        <p class="hero-subtitle">Cambodia's Premier Innovation Hub for Technology, Digital
+                            Transformation, and Entrepreneurship</p>
+                        <div class="hero-buttons justify-content-center">
+                            <a href="#about" class="btn btn-hero-primary">Explore More</a>
+                            <a href="news.html" class="btn btn-hero-secondary">Latest News</a>
+                        </div>
+                    </div>
+                    <div class="hero-stats justify-content-center">
+                        <div class="stat-item">
+                            <span class="stat-number">5000+</span>
+                            <span class="stat-label">Community Members</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Events Hosted</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">80+</span>
+                            <span class="stat-label">Startups Supported</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">What We Offer</div>
+                <h2 class="section-title">Empowering Innovation & Growth</h2>
+                <p class="section-description">We provide comprehensive resources, programs, and support to help tech
+                    entrepreneurs and innovators thrive in the digital economy</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3 class="feature-title">Tech Events & Festivals</h3>
+                        <p class="feature-description">Annual tech festivals, conferences, workshops, and networking
+                            events bringing together innovators, developers, and industry leaders from across ASEAN.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3 class="feature-title">Startup Incubation</h3>
+                        <p class="feature-description">Comprehensive incubation and acceleration programs providing
+                            mentorship, resources, and funding opportunities to help startups scale successfully.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 class="feature-title">Innovation Hub</h3>
+                        <p class="feature-description">State-of-the-art collaborative workspace equipped with modern
+                            facilities for developers, designers, and entrepreneurs to innovate and create.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h3 class="feature-title">Training Programs</h3>
+                        <p class="feature-description">Hands-on workshops and bootcamps covering cutting-edge
+                            technologies, from web development and mobile apps to AI and blockchain.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="feature-title">Community Network</h3>
+                        <p class="feature-description">Join a vibrant ecosystem of tech enthusiasts, entrepreneurs,
+                            investors, and experts collaborating to drive innovation in Cambodia.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 class="feature-title">Partnership Opportunities</h3>
+                        <p class="feature-description">Connect with potential partners, investors, and clients through
+                            our extensive network and partnership facilitation programs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop"
+                        alt="Tech Event" class="img-fluid about-image">
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <div class="section-subtitle">About Us</div>
+                        <h2>Building Cambodia's Digital Future</h2>
+                        <p>Mekong Tech Center is the leading innovation hub in Cambodia, dedicated to fostering
+                            technological advancement and entrepreneurship. We create opportunities for startups,
+                            developers, and tech enthusiasts to learn, collaborate, and build innovative solutions.</p>
+                        <p>Our mission is to accelerate digital transformation across Cambodia and the Greater Mekong
+                            region by providing world-class resources, mentorship, and networking opportunities.</p>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check-circle"></i> Premier tech events and conferences</li>
+                            <li><i class="fas fa-check-circle"></i> Comprehensive startup support programs</li>
+                            <li><i class="fas fa-check-circle"></i> Access to investors and funding opportunities</li>
+                            <li><i class="fas fa-check-circle"></i> World-class mentorship and training</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary-custom mt-3">Learn More About Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Upcoming Events</div>
+                <h2 class="section-title">Don't Miss Out</h2>
+                <p class="section-description">Join us for exciting tech events, workshops, and networking opportunities
+                </p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop"
+                            alt="Event" class="event-image">
+                        <div class="event-content">
+                            <div class="event-date"><i class="far fa-calendar me-2"></i>July 19-20, 2026</div>
+                            <h3 class="event-title">Mekong Tech Fest 2026</h3>
+                            <p class="event-description">Cambodia's largest technology festival featuring keynote
+                                speakers, workshops, and startup exhibitions.</p>
+                            <div class="event-meta">
+                                <span><i class="fas fa-map-marker-alt me-1"></i> Factory Phnom Penh</span>
+                                <span><i class="fas fa-users me-1"></i> 5000+ Attendees</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&h=400&fit=crop"
+                            alt="Event" class="event-image">
+                        <div class="event-content">
+                            <div class="event-date"><i class="far fa-calendar me-2"></i>Nov 25, 2025</div>
+                            <h3 class="event-title">Full Stack Bootcamp</h3>
+                            <p class="event-description">Intensive 12-week program to become a professional full-stack
+                                web developer from scratch.</p>
+                            <div class="event-meta">
+                                <span><i class="fas fa-map-marker-alt me-1"></i> Online & Onsite</span>
+                                <span><i class="fas fa-clock me-1"></i> 12 Weeks</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=400&fit=crop"
+                            alt="Event" class="event-image">
+                        <div class="event-content">
+                            <div class="event-date"><i class="far fa-calendar me-2"></i>Dec 5, 2025</div>
+                            <h3 class="event-title">Monthly Tech Mixer</h3>
+                            <p class="event-description">Network with developers, entrepreneurs, and tech leaders in an
+                                informal evening gathering.</p>
+                            <div class="event-meta">
+                                <span><i class="fas fa-map-marker-alt me-1"></i> Tech Hub</span>
+                                <span><i class="fas fa-users me-1"></i> 150+ Attendees</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Latest Updates</div>
+                <h2 class="section-title">News & Insights</h2>
+                <p class="section-description">Stay informed with the latest news, trends, and stories from our tech
+                    community</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <article class="news-card-home">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop"
+                            alt="News" class="news-image-home">
+                        <div class="news-content-home">
+                            <div class="news-category">Events</div>
+                            <h3 class="news-title-home">
+                                <a href="news-detail.html">Mekong Tech Fest 2025 Announces Keynote Speakers</a>
+                            </h3>
+                            <div class="news-date">
+                                <i class="far fa-calendar me-1"></i> November 5, 2025
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <article class="news-card-home">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=400&fit=crop"
+                            alt="News" class="news-image-home">
+                        <div class="news-content-home">
+                            <div class="news-category">Technology</div>
+                            <h3 class="news-title-home">
+                                <a href="news-detail.html">AI and Machine Learning in Cambodia's Tech Scene</a>
+                            </h3>
+                            <div class="news-date">
+                                <i class="far fa-calendar me-1"></i> November 3, 2025
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <article class="news-card-home">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop"
+                            alt="News" class="news-image-home">
+                        <div class="news-content-home">
+                            <div class="news-category">Community</div>
+                            <h3 class="news-title-home">
+                                <a href="news-detail.html">New Partnership Program for Tech Startups</a>
+                            </h3>
+                            <div class="news-date">
+                                <i class="far fa-calendar me-1"></i> November 1, 2025
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="news.html" class="btn btn-primary-custom">View All News</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Ready to Join Our Community?</h2>
+            <p class="cta-description">Connect with innovators, learn new skills, and be part of Cambodia's thriving
+                tech ecosystem</p>
+            <div class="hero-buttons justify-content-center">
+                <a href="#" class="btn btn-hero-primary">Get Started Today</a>
+                <a href="#" class="btn btn-hero-secondary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</main>

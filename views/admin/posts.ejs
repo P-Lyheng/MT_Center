@@ -1,0 +1,53 @@
+<h1 class="mb-4">
+    <i class="bi bi-file-earmark-text"></i> All Posts
+  </h1>
+  
+  <div class="d-flex justify-content-end mb-3">
+    <a href="/admin/posts/create" class="btn btn-primary">
+      <i class="bi bi-plus-circle"></i> Create New Post
+    </a>
+  </div>
+  
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <h5 class="card-title mb-3">Post List</h5>
+      
+      <div class="table-responsive">
+        <table class="table table-striped table-hover">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Category</th>
+              <th>Author</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% if (posts && posts.length > 0) { %>
+              <% posts.forEach(post => { %>
+                <tr>
+                  <td><%= post.title %></td>
+                  <td><%= post.category %></td>
+                  <td><%= post.author.name %></td>
+                  <td><%= new Date(post.createdAt).toLocaleDateString() %></td>
+                  <td><span class="badge bg-<%= post.status === 'published' ? 'success' : 'warning' %>"><%= post.status %></span></td>
+                  <td>
+                    <a href="/admin/posts/edit/<%= post._id %>" class="btn btn-sm btn-info me-1" title="Edit"><i class="bi bi-pencil"></i></a>
+                    <form action="/admin/posts/delete/<%= post._id %>?_method=DELETE" method="POST" style="display:inline;">
+                      <button type="submit" class="btn btn-sm btn-danger" title="Delete" onclick="return confirm('Are you sure you want to delete this post?');"><i class="bi bi-trash"></i></button>
+                    </form>
+                  </td>
+                </tr>
+              <% }) %>
+            <% } else { %>
+              <tr>
+                <td colspan="6" class="text-center text-muted">No posts found. Start by creating one!</td>
+              </tr>
+            <% } %>
+            </tbody>
+        </table>
+      </div>
+    </div>
+  </div>

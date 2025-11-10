@@ -1,0 +1,120 @@
+<!-- Top Bar -->
+<div class="top-bar">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="d-flex justify-content-between align-items-center py-2">
+                    <div class="d-flex align-items-center gap-4">
+                        <span class="d-none d-md-inline-flex align-items-center">
+                            <i class="far fa-calendar me-2"></i>
+                            Mekong Tech Fest 2025 | July 19-20, Factory Phnom Penh
+                        </span>
+                        <a href="#" class="top-bar-link d-none d-lg-inline">
+                            Register Now <i class="fas fa-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Main Header -->
+<header class="main-header">
+    <nav class="navbar navbar-expand-lg navbar-light py-3">
+        <div class="container">
+            <a href="/" class="navbar-brand logo-wrapper">
+                <div class="d-flex align-items-center">
+                    <div class="logo-icon me-3">
+                        <span>MT</span>
+                    </div>
+                    <div class="logo-content">
+                        <h1 class="logo-title mb-0">Mekong Tech Center</h1>
+                        <p class="logo-subtitle mb-0">Latest Technology News & Innovation</p>
+                    </div>
+                </div>
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link px-3" href="/">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle px-3" href="#" role="button" data-bs-toggle="dropdown">
+                            News & Articles
+                        </a>
+                        <ul class="dropdown-menu shadow-sm border-0">
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-brain me-2"></i>AI & Machine Learning</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-rocket me-2"></i>Startups & Ventures</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-lightbulb me-2"></i>Innovation</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-users me-2"></i>Events & Conferences</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3" href="https://techfest.hk/" target="_blank">Tech Festival</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3" href="/community">Community</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3" href="/about">About Us</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn-search" onclick="toggleSearch()">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a href="#" class="btn btn-primary-custom px-4">
+                            <i class="far fa-envelope me-2"></i>Subscribe
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="search-section" id="searchSection">
+        <div class="container">
+            <div class="row justify-content-center py-4">
+                <div class="col-lg-8">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search search-icon-input"></i>
+                        <input type="text" class="form-control search-input" placeholder="Search for articles, news, events, and more...">
+                        <button class="btn-close-search" onclick="toggleSearch()">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="search-suggestions mt-3">
+                        <span class="suggestion-label">Popular searches:</span>
+                        <a href="#" class="suggestion-tag">AI Technology</a>
+                        <a href="#" class="suggestion-tag">Startup News</a>
+                        <a href="#" class="suggestion-tag">Tech Events</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<script>
+    function toggleSearch() {
+        const searchSection = document.getElementById('searchSection');
+        searchSection.classList.toggle('active');
+        if (searchSection.classList.contains('active')) {
+            searchSection.querySelector('.search-input').focus();
+        }
+    }
+</script>
